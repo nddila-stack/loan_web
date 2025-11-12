@@ -1,0 +1,262 @@
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HanBridge Finance — 빠르고 간편한 대출</title>
+    <meta
+      name="description"
+      content="한국 고객을 위한 신속·투명 대출. 모바일에서 몇 분 만에 신청하세요."
+    />
+    <meta property="og:title" content="HanBridge Finance" />
+    <meta
+      property="og:description"
+      content="빠르고 간편한 대출, 신속한 심사와 투명한 조건."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__wrap">
+        <a class="logo" href="#home">₩ HanBridge</a>
+
+        <!-- checkbox BEFORE nav -->
+        <input
+          type="checkbox"
+          id="navToggle"
+          class="nav__checkbox"
+          aria-hidden="true"
+        />
+        <label for="navToggle" class="nav__toggle" aria-label="메뉴">≡</label>
+
+        <nav class="nav">
+          <a href="#apply">대출 신청</a>
+          <a href="#company">회사 소개</a>
+          <a href="#steps">절차</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <a class="btn btn--sm btn--primary header__cta" href="#apply"
+          >지금 신청</a
+        >
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="section hero" id="home">
+      <div class="container hero__wrap">
+        <div class="hero__text">
+          <h1 class="hero__title">
+            빠르고 간편한 대출, <span class="brand">한브릿지 파이낸스</span>
+          </h1>
+          <p class="hero__subtitle">
+            신속한 심사와 투명한 조건으로 필요한 자금을 마련하세요. 모바일에서
+            몇 분 만에 신청할 수 있습니다.
+          </p>
+          <div class="hero__ctas">
+            <a class="btn btn--primary" href="#apply">3분 만에 신청하기</a>
+            <a class="btn btn--ghost" href="#company">회사 소개</a>
+          </div>
+          <ul class="hero__badges">
+            <li>신속 심사</li>
+            <li>투명 수수료</li>
+            <li>모바일 최적화</li>
+            <li>보안 강화</li>
+          </ul>
+        </div>
+        <div class="hero__card card">
+          <div class="card__header">
+            <h3 class="card__title">빠른 견적 계산기</h3>
+            <small class="muted">샘플</small>
+          </div>
+          <div class="form form--tight">
+            <label
+              >희망 대출금액
+              <input
+                id="amount"
+                type="range"
+                min="1000000"
+                max="50000000"
+                step="500000"
+                value="5000000"
+              />
+            </label>
+            <div class="form__hint">
+              <strong id="amountLabel">₩5,000,000</strong>
+            </div>
+            <label
+              >대출 기간 (개월)
+              <input
+                id="term"
+                type="range"
+                min="6"
+                max="60"
+                step="6"
+                value="12"
+              />
+            </label>
+            <div class="form__hint"><strong id="termLabel">12개월</strong></div>
+            <div class="pill pill--info">
+              <div class="pill__title">예상 월 상환금 (예시)</div>
+              <div class="pill__value" id="emi">₩450,000</div>
+              <div class="pill__note">
+                * 연 8% 가정. 실제 조건은 심사 결과에 따라 달라집니다.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apply -->
+    <section class="section apply" id="apply">
+      <div class="container">
+        <h2 class="section__title">대출 신청</h2>
+        <form id="loanForm" class="form grid-2">
+          <label
+            >성함 <input name="name" required placeholder="홍길동"
+          /></label>
+          <label
+            >연락처
+            <input name="phone" type="tel" required placeholder="010-0000-0000"
+          /></label>
+          <label
+            >이메일
+            <input name="email" type="email" placeholder="you@example.com"
+          /></label>
+          <label
+            >월 소득(원)
+            <input name="income" inputmode="numeric" placeholder="3,000,000"
+          /></label>
+          <label class="grid-2__full"
+            >자금 사용 용도
+            <input name="purpose" placeholder="예: 사업 운영, 차량 구입 등"
+          /></label>
+          <label class="checkbox grid-2__full">
+            <input type="checkbox" required /> (필수) 개인(신용)정보 수집·이용
+            및 제공에 동의합니다.
+          </label>
+          <button class="btn btn--primary grid-2__full" type="submit">
+            신청서 제출
+          </button>
+          <p id="formMsg" class="success hidden">
+            신청이 접수되었습니다. 곧 연락드리겠습니다.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Company -->
+    <section class="section company" id="company">
+      <div class="container grid-2">
+        <div>
+          <h2 class="section__title">회사 소개</h2>
+          <p>
+            한브릿지 파이낸스는 한국 고객을 위한 맞춤형 금융 솔루션을 제공하는
+            핀테크 회사입니다. 신뢰와 투명성을 바탕으로 개인 및 소상공인의
+            성장에 필요한 자금 조달을 돕고 있습니다.
+          </p>
+          <ul class="list">
+            <li>설립: 2022년</li>
+            <li>주요 서비스: 신속 대출, 사업자 대출, 맞춤형 상환 계획</li>
+            <li>핵심 가치: 고객 중심, 준법, 데이터 보안</li>
+          </ul>
+        </div>
+        <div class="stats">
+          <div class="stat card">
+            <div class="stat__k">고객 만족도</div>
+            <div class="stat__v">4.9/5</div>
+          </div>
+          <div class="stat card">
+            <div class="stat__k">평균 승인 소요</div>
+            <div class="stat__v">24시간 이내</div>
+          </div>
+          <div class="stat card">
+            <div class="stat__k">서비스 지역</div>
+            <div class="stat__v">대한민국 전역</div>
+          </div>
+          <div class="stat card">
+            <div class="stat__k">지원 채널</div>
+            <div class="stat__v">카카오톡, 이메일, 전화</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="section steps" id="steps">
+      <div class="container steps__wrap">
+        <article class="step card">
+          <div class="badge">1</div>
+          <h3>온라인 신청</h3>
+          <p>간단한 정보 입력으로 신청 접수</p>
+        </article>
+        <article class="step card">
+          <div class="badge">2</div>
+          <h3>신속 심사</h3>
+          <p>서류 확인 및 한도·금리 안내</p>
+        </article>
+        <article class="step card">
+          <div class="badge">3</div>
+          <h3>자금 실행</h3>
+          <p>계약 완료 후 신속 송금</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <h2 class="section__title">자주 묻는 질문</h2>
+        <details class="faq__item card">
+          <summary>승인까지 얼마나 걸리나요?</summary>
+          <p>대부분 신청서 접수 후 24~48시간 내에 안내드립니다.</p>
+        </details>
+        <details class="faq__item card">
+          <summary>금리는 어떻게 결정되나요?</summary>
+          <p>
+            신용도, 소득, 대출 기간 등 다양한 요소를 종합적으로 고려하여
+            산정됩니다.
+          </p>
+        </details>
+        <details class="faq__item card">
+          <summary>중도상환 수수료가 있나요?</summary>
+          <p>상품에 따라 다를 수 있으니 계약 전 약관을 확인해 주세요.</p>
+        </details>
+        <p class="note">
+          본 웹사이트의 모든 정보는 예시이며, 실제 대출 조건은 심사 결과 및
+          계약서에 따릅니다. 법령 및 감독규정 준수.
+        </p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__wrap">
+        <div class="footer__brand">
+          <a class="logo" href="#home">₩ HanBridge Finance</a>
+          <p class="muted">고객 중심의 신뢰할 수 있는 금융 파트너</p>
+        </div>
+        <div class="footer__links">
+          <a href="#">이용약관</a>
+          <a href="#">개인정보 처리방침</a>
+          <a href="#apply">대출 신청</a>
+        </div>
+        <address class="footer__contact">
+          <div>전화: 1644-0000</div>
+          <div>이메일: support@hanbridge.finance</div>
+          <div>카카오톡 채널: @hanbridge</div>
+        </address>
+      </div>
+      <div class="container footer__copy">
+        © 2025 HanBridge Finance. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
